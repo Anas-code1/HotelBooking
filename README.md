@@ -27,7 +27,7 @@ In another terminal:
 ```bash
 cd server
 npm install
-npm run dev
+npm run server
 ```
 
 Configure the external Clerk, MongoDB, and Cloudinary services using local environment variables before testing integrations. Do not commit credentials. No benchmark or production booking-volume claims are included.
